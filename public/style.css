@@ -224,3 +224,13 @@ a { color: var(--ember-deep); }
   .foot .cols { grid-template-columns: 1fr; }
   .hero { padding-top: 36px; }
 }
+
+/* ---- shop photo gallery (shop_photos_inject template) ---- */
+.gph-sec { padding: 6px 0 2px; }
+.gph-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 10px; }
+.gph-grid .gph { margin: 0; }
+.gph-grid figure { margin: 0; }
+.gph-grid img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; background: var(--card); }
+.gph-grid figcaption { margin-top: 7px; font-size: 0.82rem; line-height: 1.45; color: var(--mute); }
+@media (max-width: 900px) { .gph-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .gph-grid { grid-template-columns: 1fr; } }
