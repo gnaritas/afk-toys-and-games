@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afk-toys-and-games-demo.up.railway.app/sitemap.xml
